@@ -166,37 +166,37 @@ export const reviews = [
 export const certificates = [
   {
     title: "Cloud Practitioner - AWS Simulearn",
-    image: "/assets/certificates/CloudPractitionerAWS_Simulearn.jpg",
+    image: "/assets/certificates/CloudPractitionerAWS_Simulearn.png",
     href: "https://drive.google.com/file/d/1QYSiLnMTaw1yL-DRP6CD14Zn9KQC2x_n/view?usp=sharing",
   },
   {
     title: "GFG - AWS Certified Cloud Practitioner",
-    image: "/assets/certificates/GFG_AWS_Cloud_Practitioner.jpg",
+    image: "/assets/certificates/GFG_AWS_Cloud_Practitioner.png",
     href: "https://drive.google.com/file/d/1xHhsdV936cMvWBvpvDmFVzlak-aX4vXu/view?usp=sharing"
   },
   {
     title: "Guvi Python",
-    image: "/assets/certificates/Guvi Python Certificate.jpg",
+    image: "/assets/certificates/Guvi Python Certificate.png",
     href: "https://drive.google.com/file/d/1WlfH0Z18OoLHTzTnDoeq7DmfmBrVMAUg/view?usp=sharing"
   },
   {
     title: "HackerRank Problem Solving",
-    image: "/assets/certificates/HackerRank Problem Solving.jpg",
+    image: "/assets/certificates/HackerRank Problem Solving.png",
     href: "https://drive.google.com/file/d/1PyP4JnM-4pHIULg4vDVClxPYVsi-yVK5/view?usp=sharing"
   },
   {
     title: "ICCNSML",
-    image: "/assets/certificates/ICCNSML.jpg",
+    image: "/assets/certificates/ICCNSML.png",
     href: "https://drive.google.com/file/d/1c9IijVTHnj39a7CIUa_9UYRjV8Y5s1qN/view?usp=sharing"
   },
   {
     title: "Introduction to AI",
-    image: "/assets/certificates/Introduction to AI.jpg",
+    image: "/assets/certificates/Introduction to AI.png",
     href: "https://drive.google.com/file/d/1AZOaYoBA_dhirnfvfZtdsE08IYCjOzCq/view?usp=sharing"
   },
   {
     title: "Introduction To Programming In C",
-    image: "/assets/certificates/Introduction To Programming In C.jpg",
+    image: "/assets/certificates/Introduction To Programming In C.png",
     href: "https://drive.google.com/file/d/1Qf9tkLemgQDF0x8BmCGohTep9sYmMfiq/view?usp=sharing"
   }
 ];

@@ -34,7 +34,7 @@ export function Project() {
   useOutsideClick(ref, () => setProject(null));
 
   return (
-    <div className="w-full max-w-4xl mx-auto flex flex-col gap-6">
+    <div className="w-full  mx-auto flex flex-col gap-6">
       {/* Background overlay */}
       <AnimatePresence>
         {project && (

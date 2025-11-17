@@ -14,7 +14,7 @@ export default function ParallaxBackground() {
                 <motion.div 
                     className="absolute inset-0 w-full h-screen -z-50" 
                     style={{
-                        backgroundImage: "url(/assets/sky.jpg)",
+                        backgroundImage: "url(/assets/sky.png)",
                         backgroundPosition: "bottom",
                         backgroundSize: "cover",
                         objectFit: "fill",

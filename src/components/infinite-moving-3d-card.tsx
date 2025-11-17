@@ -16,39 +16,38 @@ type MakeCardProps = {
 
 const MakeCard: React.FC<MakeCardProps> = ({ item }) => {
   return (
-    <CometCard className="my-5 w-80 md:my-10">
+    <CometCard className="w-72 md:w-80 transition-transform duration-300 hover:scale-[1.03]">
       <Link
         href={item.href}
         target="_blank"
         rel="noopener noreferrer"
-        className="flex w-full cursor-pointer flex-col items-stretch rounded-[16px] border border-gray-700 p-2 md:p-4"
-        style={{ transformStyle: "preserve-3d" }}
+        className="flex w-full flex-col rounded-2xl bg-[#0f0f0f] border border-white/10 p-4 shadow-xl hover:shadow-2xl hover:shadow-white/5 transition"
         aria-label={`View ${item.title}`}
       >
-        <div className="text-lg font-medium h-[70px] w-full">
+        {/* Title */}
+        <div className="text-base md:text-lg font-semibold text-white/90 min-h-[60px]">
           {item.title}
         </div>
-        <div className="mx-2 flex-1">
-          <div className="relative mt-2 aspect-square w-[300px] h-[320px]">
-            <Image
-              width={320}
-              height={240}
-              loading="lazy"
-              className="absolute inset-0 rounded-[16px] h-full w-full object-fit"
-              alt={`${item.title} Badge`}
-              src={item.image}
-              style={{
-                boxShadow: "rgba(0, 0, 0, 0.05) 0px 5px 6px 0px",
-              }}
-            />
-          </div>
+
+        {/* Image */}
+        <div className="relative mt-3 w-full h-48 md:h-56 flex items-center justify-center overflow-hidden rounded-xl bg-black/20">
+          <Image
+            src={item.image}
+            alt={item.title}
+            width={400}
+            height={300}
+            loading="lazy"
+            className="object-contain w-full h-full rounded-xl"
+          />
         </div>
 
-        <div className="text-end mt-5 text-gray-300 opacity-50">View →</div>
+        {/* Footer */}
+        <div className="mt-4 text-end text-sm text-gray-400">View →</div>
       </Link>
     </CometCard>
   );
 };
+
 
 export const InfiniteMovingCards = ({
   items,
@@ -127,9 +126,9 @@ export const InfiniteMovingCards = ({
       <ul
         ref={scrollerRef}
         className={cn(
-          "flex w-max min-w-full shrink-0 flex-nowrap gap-7",
+          "flex w-max min-w-full shrink-0 flex-nowrap gap-10 py-4",
           start && "animate-scroll",
-          pauseOnHover && "hover:[animation-play-state:paused]",
+          pauseOnHover && "hover:[animation-play-state:paused]"
         )}
       >
         {items.map((item, idx) => (
